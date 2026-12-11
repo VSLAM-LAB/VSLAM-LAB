@@ -747,7 +747,7 @@ rerun-vis.args = [
 rerun-vis.cwd = "Utilities"
 
 [feature.rerun.dependencies]
-rerun-sdk = "0.31.*"
+rerun-sdk = "0.46.*"
 opencv = "*"
 numpy = "*"
 pandas = "*"

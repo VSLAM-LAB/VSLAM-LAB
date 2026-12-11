@@ -159,7 +159,7 @@ def main() -> None:
         rgb = cv2.cvtColor(rgb, cv2.COLOR_BGR2RGB)
 
         rr.set_time("frame", sequence=frame_idx)
-        rr.set_time("timestamp_ns", sequence=ts_ns)
+        rr.set_time("timestamp_ns", timestamp=np.datetime64(ts_ns, "ns"))
 
         # Camera pose
         if gt_df is not None:
