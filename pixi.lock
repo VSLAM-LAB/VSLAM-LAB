@@ -3968,7 +3968,7 @@ environments:
       - conda: https://prefix.dev/conda-forge/linux-64/rav1e-0.8.1-hbab41bb_2.conda
       - conda: https://prefix.dev/conda-forge/linux-64/re2-2025.11.05-hbf548d4_4.conda
       - conda: https://prefix.dev/conda-forge/linux-64/readline-8.3-hd6e31c0_1.conda
-      - conda: https://prefix.dev/conda-forge/linux-64/rerun-sdk-0.31.4-py313hd5923b1_0.conda
+      - conda: https://prefix.dev/conda-forge/linux-64/rerun-sdk-0.47.0-py310hed39ff5_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/s2n-1.7.7-ha5dc4ae_0.conda
       - conda: https://prefix.dev/conda-forge/linux-64/sdl2-2.32.56-hee9eb32_1.conda
       - conda: https://prefix.dev/conda-forge/linux-64/sdl3-3.4.20-h8e1bbd5_2.conda
@@ -31144,28 +31144,33 @@ packages:
   run_exports: {}
   size: 43632582
   timestamp: 1740765853182
-- conda: https://prefix.dev/conda-forge/linux-64/rerun-sdk-0.31.4-py313hd5923b1_0.conda
-  sha256: 8a609ded6ea56f45f475c23384aa54c636045cb27455c7f7fedb80f2b1562c75
-  md5: a7d7f212c0e2dae3c341f071369ecddd
+- conda: https://prefix.dev/conda-forge/linux-64/rerun-sdk-0.47.0-py310hed39ff5_0.conda
+  noarch: python
+  sha256: 12c34e3cac5d58487bbcdbf68afda58813cbd1589ef954b3d7d86c5929e6c42c
+  md5: edd9bc95caeab85ad0377e26a0a5a372
   depends:
-  - __glibc >=2.17,<3.0.a0
-  - anywidget
+  - python
   - attrs >=23.1.0
+  - anywidget
   - jupyter-ui-poll
-  - libgcc >=14
-  - libstdcxx >=14
-  - numpy >=1.23
-  - pillow
-  - pyarrow >=14.0.2
-  - python >=3.13,<3.14.0a0
-  - python_abi 3.13.* *_cp313
+  - numpy >=1.26
+  - pillow >=8.0.0
+  - psutil >=5.9
+  - pyarrow >=18.0.0
   - typing_extensions >=4.5
+  - libstdcxx >=15
+  - libgcc >=15
+  - __glibc >=2.17,<3.0.a0
+  - libudev1 >=257.13
+  - _python_abi3_support 1.*
+  - cpython >=3.10
   constrains:
+  - ipykernel !=7.0.*
   - __glibc >=2.17
   license: MIT OR Apache-2.0
   run_exports: {}
-  size: 101927552
-  timestamp: 1777580089044
+  size: 159440243
+  timestamp: 1797473818086
 - conda: https://prefix.dev/conda-forge/linux-64/rhash-1.4.6-hb03c661_2.conda
   sha256: 186a5b225077ad5f4656966da947d43307101950751ef4a239b455588756b4e1
   md5: 007602d697e07c11ff9864964eba5ee3
