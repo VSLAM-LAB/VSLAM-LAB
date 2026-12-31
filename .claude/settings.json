@@ -8,12 +8,12 @@
       "WebSearch",
       "Write(**)",
       "Edit(**)",
-      "Write(//home/alejandro/VSLAM-LAB-Benchmark/**)",
-      "Edit(//home/alejandro/VSLAM-LAB-Benchmark/**)",
+      "Write(../VSLAM-LAB-Benchmark/**)",
+      "Edit(../VSLAM-LAB-Benchmark/**)",
       "Bash(*)",
-      "Write(//home/alejandro/VSLAM-LAB-Evaluation/**)",
-      "Edit(//home/alejandro/VSLAM-LAB-Evaluation/**)",
-      "Write(//home/alejandro/conda-packages**)"
+      "Write(../VSLAM-LAB-Evaluation/**)",
+      "Edit(../VSLAM-LAB-Evaluation/**)",
+      "Write(../conda-packages**)"
     ],
     "deny": [
       "Bash(git push *)",
@@ -26,15 +26,14 @@
       "Bash(git config *)",
       "Bash(git * --no-verify*)",
       "Bash(git * --no-gpg-sign*)",
-      "Read(//home/alejandro/.ssh/**)",
-      "Read(//home/alejandro/.aws/**)",
-      "Read(//home/alejandro/.config/gh/**)"
+      "Read(~/.ssh/**)",
+      "Read(~/.aws/**)",
+      "Read(~/.config/gh/**)"
     ],
     "additionalDirectories": [
-      "/home/alejandro/VSLAM-LAB-Benchmark",
-      "/home/alejandro/VSLAM-LAB-Evaluation",
-      "/home/alejandro/conda-packages",
-      "/tmp/claude-1001/-home-alejandro-VSLAM-LAB"
+      "../VSLAM-LAB-Benchmark",
+      "../VSLAM-LAB-Evaluation",
+      "../conda-packages"
     ]
   },
   "hooks": {
